@@ -48,3 +48,5 @@ O projeto utiliza as seguintes tecnologias:
    # Abra o arquivo .csproj ou .sln no Visual Studio
    # Restaure os pacotes NuGet (se houver)
    # Pressione F5 para rodar o projeto localmente
+📧 Contato
+Adiel Santos Fontes (Fydelis) GitHub: @fydelis2025
