@@ -1,0 +1,63 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Logon.master.cs" Inherits="Logon" %>
+
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>BIOGHET SISTEMAS - ACESSO RESTRITO</title>
+    	<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--===============================================================================================-->	
+	<link rel="icon" type="image/png" href="arqlogon/images/icons/favicon.ico"/>
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/bootstrap/css/bootstrap.min.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/fonts/iconic/css/material-design-iconic-font.min.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/animate/animate.css">
+<!--===============================================================================================-->	
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/css-hamburgers/hamburgers.min.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/animsition/css/animsition.min.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/select2/select2.min.css">
+<!--===============================================================================================-->	
+	<link rel="stylesheet" type="text/css" href="arqlogon/vendor/daterangepicker/daterangepicker.css">
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="arqlogon/css/util.css">
+	<link rel="stylesheet" type="text/css" href="arqlogon/css/main.css">
+<!--===============================================================================================-->
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" class="login100-form validate-form" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+    
+    <div id="dropDownSelect1"></div>
+	
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/jquery/jquery-3.2.1.min.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/animsition/js/animsition.min.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/bootstrap/js/popper.js"></script>
+	<script src="arqlogon/vendor/bootstrap/js/bootstrap.min.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/select2/select2.min.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/daterangepicker/moment.min.js"></script>
+	<script src="arqlogon/vendor/daterangepicker/daterangepicker.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/vendor/countdowntime/countdowntime.js"></script>
+<!--===============================================================================================-->
+	<script src="arqlogon/js/main.js"></script>
+</body>
+</html>
